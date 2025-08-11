@@ -1,0 +1,17 @@
+# ---- Code formatter (Black)
+[tool.black]
+line-length = 100
+target-version = ["py313"]
+
+# ---- Linter & import sorting (Ruff)
+[tool.ruff]
+line-length = 100
+target-version = "py313"
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]  # E,F: errors; I: import sorting
+
+# ---- Pytest configuration
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
